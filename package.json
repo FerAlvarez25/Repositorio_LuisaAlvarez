@@ -1,0 +1,14 @@
+{
+  "name": "app-backend",
+  "version": "1.0.0",
+  "description": "Backend Node.js con Express y SQLite dockerizado",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6"
+  }
+}
